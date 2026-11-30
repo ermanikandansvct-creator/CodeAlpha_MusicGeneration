@@ -1,0 +1,5 @@
+*.keras
+vocab.pkl
+__pycache__/
+*.pyc
+midi_songs/*.mid
